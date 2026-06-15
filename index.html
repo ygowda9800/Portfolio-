@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yashwanth Gowda BM - Portfolio | Electronics & Communication Engineering Student at BIT Bangalore. Showcase of ECE projects, athletic milestones, clubs, and personal journey.">
+  <title>Yashwanth Gowda BM | ECE Engineer & Innovator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CUSTOM GLOW CURSOR -->
+  <div id="custom-cursor"></div>
+  <div id="custom-cursor-dot"></div>
+
+  <!-- DIAGNOSTIC SYSTEM PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-box">
+      <div class="preloader-title">
+        <span>YGBM_OS v1.0.4</span>
+        <span>STATUS: BOOTING</span>
+      </div>
+      <div class="preloader-terminal" id="preloader-logs">
+        <!-- Logs populated dynamically by main.js -->
+      </div>
+      <div class="preloader-progress-bar">
+        <div class="preloader-progress-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BACKGROUND COMPONENT -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <a href="#hero" class="logo">
+      <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+        <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+        <line x1="6" y1="6" x2="6" y2="6"/>
+        <line x1="6" y1="18" x2="6" y2="18"/>
+      </svg>
+      YASHWANTH<span>.ECE</span>
+    </a>
+    
+    <nav>
+      <a href="#about" class="active">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#involvement">Clubs</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Toggle Navigation Menu">
+      <i data-lucide="menu"></i>
+    </button>
+    
+    <div class="scroll-progress-container">
+      <div id="scroll-progress"></div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="hero-content">
+      <span class="hero-subtitle-top">System Launch</span>
+      <h1 class="hero-name">YASHWANTH<br><span>GOWDA BM</span></h1>
+      
+      <div class="hero-ticker-container">
+        <span class="ticker-label">STATUS //</span>
+        <span class="ticker-text" id="typewriter"></span>
+      </div>
+      
+      <p class="hero-desc">
+        19-year-old engineering student from Mandya, Karnataka, currently pursuing Electronics and Communication Engineering at Bangalore Institute of Technology, Bangalore — building a future one meaningful step at a time through learning, technology, discipline, creativity and ambition.
+      </p>
+      
+      <div class="hero-ctas">
+        <a href="#journey" class="btn btn-primary">Explore My Journey <i data-lucide="compass"></i></a>
+        <a href="#achievements" class="btn btn-secondary">Achievements <i data-lucide="award"></i></a>
+        <a href="#projects" class="btn btn-tertiary">Projects <i data-lucide="cpu"></i></a>
+        <a href="#contact" class="btn btn-secondary">Contact Me <i data-lucide="send"></i></a>
+      </div>
+      
+      <div class="hero-quote-box">
+        "Every little step I make builds the future I dream of."
+      </div>
+    </div>
+    
+    <div class="hero-graphics">
+      <div class="dashboard-ring ring-outer"></div>
+      <div class="dashboard-ring ring-mid"></div>
+      <div class="dashboard-ring ring-inner"></div>
+      
+      <!-- Interactive Oscilloscope UI Card -->
+      <div class="oscilloscope-card glass-panel">
+        <div class="scope-header">
+          <span>SIGNAL TRACE // ANALOG_IN</span>
+          <span>50 MHz</span>
+        </div>
+        <div class="scope-grid">
+          <svg class="scope-wave" viewBox="0 0 320 180">
+            <path id="wave-path" d="M 0 90 L 320 90" />
+          </svg>
+        </div>
+        <div class="scope-footer">
+          <span>Vpp: 3.24V</span>
+          <span>Freq: 1.02 kHz</span>
+          <span>STATUS: ACTIVE</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: ABOUT ME ("Who Am I?") -->
+  <section id="about">
+    <h2 class="section-title">Who <span>Am I?</span></h2>
+    <div class="about-grid">
+      
+      <div class="about-details glass-panel">
+        <!-- HUD Corners decoration -->
+        <div class="hud-decor hud-tl"></div>
+        <div class="hud-decor hud-tr"></div>
+        <div class="hud-decor hud-bl"></div>
+        <div class="hud-decor hud-br"></div>
+        
+        <h3 class="about-bio-title"><i data-lucide="user"></i> Biography</h3>
+        
+        <div class="about-meta">
+          <div class="meta-item">
+            <span class="meta-label">Name</span>
+            <span class="meta-val">Yashwanth Gowda BM</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Age</span>
+            <span class="meta-val">19 Years</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Hometown</span>
+            <span class="meta-val">Mandya, Karnataka</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Current Status</span>
+            <span class="meta-val">ECE Student, BIT Bangalore</span>
+          </div>
+        </div>
+        
+        <p class="about-desc">
+          “I believe success is built through consistency, discipline and growth. My journey in engineering is driven by curiosity, passion for technology and the desire to continuously improve with every little step I take.”
+        </p>
+      </div>
+
+      <div class="about-extra">
+        <h3 class="values-title">Core Operating Values</h3>
+        <div class="values-grid">
+          
+          <div class="value-card glass-panel">
+            <div class="value-icon-wrapper"><svg data-lucide="shield-check"></svg></div>
+            <h4>Discipline</h4>
+          </div>
+          <div class="value-card glass-panel">
+            <div class="value-icon-wrapper"><svg data-lucide="help-circle"></svg></div>
+            <h4>Curiosity</h4>
+          </div>
+          <div class="value-card glass-panel">
+            <div class="value-icon-wrapper"><svg data-lucide="trending-up"></svg></div>
+            <h4>Consistency</h4>
+          </div>
+          <div class="value-card glass-panel">
+            <div class="value-icon-wrapper"><svg data-lucide="sparkles"></svg></div>
+            <h4>Growth</h4>
+          </div>
+          <div class="value-card glass-panel">
+            <div class="value-icon-wrapper"><svg data-lucide="users"></svg></div>
+            <h4>Leadership</h4>
+          </div>
+          <div class="value-card glass-panel">
+            <div class="value-icon-wrapper"><svg data-lucide="lightbulb"></svg></div>
+            <h4>Innovation</h4>
+          </div>
+          <div class="value-card glass-panel">
+            <div class="value-icon-wrapper"><svg data-lucide="handshake"></svg></div>
+            <h4>Teamwork</h4>
+          </div>
+          <div class="value-card glass-panel">
+            <div class="value-icon-wrapper"><svg data-lucide="pencil-ruler"></svg></div>
+            <h4>Creativity</h4>
+          </div>
+          
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Stats Dashboard Indicator -->
+    <div class="stats-panel glass-panel reveal" style="margin-top: 40px;">
+      <h3 class="values-title" style="margin-bottom: 20px; border-bottom: none; padding-bottom: 0;">Performance Indicators</h3>
+      
+      <div class="stat-item">
+        <div class="stat-header">
+          <span class="stat-label">Academic Progress Node</span>
+          <span class="stat-value">ECE Core Active</span>
+        </div>
+        <div class="stat-bar">
+          <div class="stat-fill" data-width="95%"></div>
+        </div>
+      </div>
+      
+      <div class="stat-item">
+        <div class="stat-header">
+          <span class="stat-label">Athletic Running Node</span>
+          <span class="stat-value">Optimal Form</span>
+        </div>
+        <div class="stat-bar">
+          <div class="stat-fill" data-width="90%"></div>
+        </div>
+      </div>
+      
+      <div class="stat-item">
+        <div class="stat-header">
+          <span class="stat-label">Curiosity & Books Buffer</span>
+          <span class="stat-value">Compiling Daily</span>
+        </div>
+        <div class="stat-bar">
+          <div class="stat-fill" data-width="85%"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: EDUCATION & CAREER JOURNEY -->
+  <section id="journey">
+    <h2 class="section-title">Academic & <span>Career Journey</span></h2>
+    <div class="journey-container">
+      
+      <div class="timeline">
+        
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-panel">
+            <h3>Schooling</h3>
+            <span class="timeline-institution">Santhome Public School</span>
+            <ul class="timeline-details">
+              <li>Formulated solid primary academic foundation.</li>
+              <li>Consistently ranked top of the class in secondary milestones.</li>
+              <li>Engaged in athletic sprint runs and team sports events.</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-panel">
+            <h3>Pre-University</h3>
+            <span class="timeline-institution">Mandavya Pre-University College, Mandya</span>
+            <ul class="timeline-details">
+              <li>Specialized in Science core modules (Physics, Chemistry, Math).</li>
+              <li>Initiated technical hobby runs in simple circuits and logics.</li>
+              <li>Maintained sports training routines along with college prep work.</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-panel">
+            <h3>Engineering</h3>
+            <span class="timeline-institution">Bangalore Institute of Technology, Bangalore</span>
+            <ul class="timeline-details">
+              <li>Department: Electronics & Communication Engineering (ECE).</li>
+              <li>Current Status: Onset to complete 2nd semester Engineering.</li>
+              <li>Engaging in embedded micro-controllers, circuit theories, and device prototyping.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="roadmap-card glass-panel reveal">
+        <h3 class="roadmap-title"><i data-lucide="target"></i> Future Goal</h3>
+        <p class="goal-text">
+          “To become a successful Electronics Engineer and build my future through continuous learning, innovation, practical problem solving and every little step I make.”
+        </p>
+        
+        <!-- Microchip visual representation using SVG -->
+        <svg viewBox="0 0 100 100" style="width: 100%; height: 120px; stroke: var(--accent-cyan); fill: none; opacity: 0.35;">
+          <rect x="30" y="30" width="40" height="40" rx="4" stroke-width="2"/>
+          <path d="M 50 30 L 50 15 M 50 70 L 50 85 M 30 50 L 15 50 M 70 50 L 85 50" stroke-width="2"/>
+          <path d="M 40 30 L 40 20 M 60 30 L 60 20 M 40 70 L 40 80 M 60 70 L 60 80 M 30 40 L 20 40 M 30 60 L 20 60 M 70 40 L 80 40 M 70 60 L 80 60" stroke-width="1.5"/>
+          <circle cx="50" cy="50" r="8" fill="var(--accent-cyan)"/>
+        </svg>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 3: MILESTONES & ACHIEVEMENTS -->
+  <section id="achievements">
+    <h2 class="section-title">Milestones & <span>Achievements</span></h2>
+    
+    <div class="achievements-grid">
+      
+      <div class="achievement-card glass-panel reveal">
+        <div class="ach-icon-container"><svg data-lucide="trophy"></svg></div>
+        <div class="ach-meta">
+          <span>Academic</span>
+          <span>Class 7, 8, 9</span>
+        </div>
+        <h3>Class Topper</h3>
+        <p>Achieved top academic ranking during critical secondary school grades, reflecting early analytical consistency and focus.</p>
+      </div>
+
+      <div class="achievement-card glass-panel reveal">
+        <div class="ach-icon-container"><svg data-lucide="medal"></svg></div>
+        <div class="ach-meta">
+          <span>Sports</span>
+          <span>Year: 2023</span>
+        </div>
+        <h3>Secured 3rd Place</h3>
+        <p>Finished 3rd in Division level Kabaddi Tournament. Held at Shantha Vidyaniketan, Kakalachinte, Bangalore.</p>
+      </div>
+
+      <div class="achievement-card glass-panel reveal">
+        <div class="ach-icon-container"><svg data-lucide="languages"></svg></div>
+        <div class="ach-meta">
+          <span>Literature</span>
+          <span>Year: 2023</span>
+        </div>
+        <h3>1st Prize winner</h3>
+        <p>Recognized for writing and articulation at the regional Kannada Literature & Poetry Competition.</p>
+      </div>
+
+      <div class="achievement-card glass-panel reveal">
+        <div class="ach-icon-container"><svg data-lucide="users-round"></svg></div>
+        <div class="ach-meta">
+          <span>Sports</span>
+          <span>Inter-School</span>
+        </div>
+        <h3>1st Prize - Kho-Kho</h3>
+        <p>Led tactical strategies for the school Kho-Kho team, securing the championship position in interschool tournaments.</p>
+      </div>
+
+      <div class="achievement-card glass-panel reveal">
+        <div class="ach-icon-container"><svg data-lucide="timer"></svg></div>
+        <div class="ach-meta">
+          <span>Athletics</span>
+          <span>2023–2025</span>
+        </div>
+        <h3>Active Track Athlete</h3>
+        <p>Maintained a persistent schedule of short sprints, honing endurance, cardiovascular health, and physical grit.</p>
+      </div>
+
+      <div class="achievement-card glass-panel reveal">
+        <div class="ach-icon-container"><svg data-lucide="presentation"></svg></div>
+        <div class="ach-meta">
+          <span>Innovation</span>
+          <span>Year: 2026</span>
+        </div>
+        <h3>3rd Place - IDEA2INNOVATION</h3>
+        <p>Won third prize in Poster Presentation Competition, held by ECE Dept, Bangalore Institute of Technology.</p>
+      </div>
+
+    </div>
+
+    <!-- Counting statistics counters -->
+    <div class="counter-grid glass-panel reveal">
+      <div class="counter-item">
+        <span class="counter-number" data-target="3" id="years-ath">0</span>
+        <span class="counter-label">Years of Athletics</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-target="6">0</span>
+        <span class="counter-label">Honors & Medals</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-target="10">0</span>
+        <span class="counter-label">Active ECE Modules</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: CLUBS & INVOLVEMENT -->
+  <section id="involvement">
+    <h2 class="section-title">Clubs, Communities & <span>Leadership</span></h2>
+    <div class="clubs-container">
+      
+      <div class="clubs-grid">
+        
+        <div class="club-card glass-panel reveal">
+          <div class="club-icon"><svg data-lucide="music"></svg></div>
+          <div class="club-info">
+            <h3>Samskruti Club</h3>
+            <span>BIT Bangalore</span>
+          </div>
+        </div>
+
+        <div class="club-card glass-panel reveal">
+          <div class="club-icon"><svg data-lucide="dumbbell"></svg></div>
+          <div class="club-info">
+            <h3>Sports Club</h3>
+            <span>BIT Bangalore</span>
+          </div>
+        </div>
+
+        <div class="club-card glass-panel reveal">
+          <div class="club-icon"><svg data-lucide="terminal"></svg></div>
+          <div class="club-info">
+            <h3>ECSA Club</h3>
+            <span>ECE Department, BIT</span>
+          </div>
+        </div>
+
+        <div class="club-card glass-panel reveal">
+          <div class="club-icon"><svg data-lucide="party-popper"></svg></div>
+          <div class="club-info">
+            <h3>Cultural Committee</h3>
+            <span>BIT Student Body</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="clubs-quote-panel glass-panel reveal">
+        <p>
+          “Being involved in clubs and committees has helped me grow as a team player, performer, volunteer and leader.”
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 5: EVENTS & EXPERIENCES -->
+  <section id="events">
+    <h2 class="section-title">Events, Performances & <span>Contributions</span></h2>
+    
+    <div class="events-timeline">
+      
+      <div class="event-strip glass-panel reveal">
+        <div class="event-year">2025</div>
+        <div class="event-content">
+          <div class="event-details">
+            <h3>Kannada Kalarava Dance routine</h3>
+            <p>Performed in the core group dance routine representing cultural heritage and BIT student pride.</p>
+          </div>
+          <span class="event-tag">Performer</span>
+        </div>
+      </div>
+
+      <div class="event-strip glass-panel reveal">
+        <div class="event-year">2026</div>
+        <div class="event-content">
+          <div class="event-details">
+            <h3>ECE Department Flashmob</h3>
+            <p>Coordinated and performed in the annual ECE student flashmob during the college cultural festival launch.</p>
+          </div>
+          <span class="event-tag">Core Dancer</span>
+        </div>
+      </div>
+
+      <div class="event-strip glass-panel reveal">
+        <div class="event-year">2026</div>
+        <div class="event-content">
+          <div class="event-details">
+            <h3>Manthan 2026 Cultural Fest</h3>
+            <p>Acted as a SUBCORE member for the Cultural Committee, handling stage management and coordinator logs.</p>
+          </div>
+          <span class="event-tag">Subcore Lead</span>
+        </div>
+      </div>
+
+      <div class="event-strip glass-panel reveal">
+        <div class="event-year">2025</div>
+        <div class="event-content">
+          <div class="event-details">
+            <h3>Annual Sports Meet, BIT</h3>
+            <p>Volunteered to orchestrate field setups and event scheduling for inter-department track matches.</p>
+          </div>
+          <span class="event-tag">Volunteer</span>
+        </div>
+      </div>
+
+      <div class="event-strip glass-panel reveal">
+        <div class="event-year">2024</div>
+        <div class="event-content">
+          <div class="event-details">
+            <h3>Trinity Study Centre</h3>
+            <p>Completed academic preparation and leadership mentorship program as a pupil node.</p>
+          </div>
+          <span class="event-tag">Pupil</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 6: HOBBIES & INTERESTS (BEYOND ACADEMICS) -->
+  <section id="hobbies">
+    <h2 class="section-title">Beyond <span>Academics</span></h2>
+    
+    <div class="hobbies-grid">
+      
+      <div class="shelf-panel glass-panel reveal">
+        <h3 class="shelf-title">Interactive Book Log</h3>
+        
+        <div class="bookshelf-container">
+          <div class="book-spine book-1" data-title="Factfulness">
+            <span>Factfulness</span>
+          </div>
+          <div class="book-spine book-2" data-title="Atomic Habits">
+            <span>Atomic Habits</span>
+          </div>
+          <div class="book-spine book-3" data-title="The Alchemist">
+            <span>The Alchemist</span>
+          </div>
+          <div class="book-spine book-4" data-title="Curious Case">
+            <span>Curious Case</span>
+          </div>
+          <div class="book-spine book-5" data-title="Comics & Novels">
+            <span>Comics & Art</span>
+          </div>
+        </div>
+        <p style="text-align: center; margin-top: 15px; font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted);">
+          [CLICK ON A SPINE TO PULL OUT BOOK LOGS]
+        </p>
+      </div>
+
+      <div class="hobbies-list">
+        
+        <div class="hobby-card glass-panel reveal">
+          <div class="hobby-icon"><svg data-lucide="footprints"></svg></div>
+          <div class="hobby-info">
+            <h3>Early Morning Sprints</h3>
+            <p>Running across morning lanes, conditioning cardiovascular health and kickstarting mental discipline.</p>
+          </div>
+        </div>
+
+        <div class="hobby-card glass-panel reveal">
+          <div class="hobby-icon"><svg data-lucide="book-open-check"></svg></div>
+          <div class="hobby-info">
+            <h3>Active Book Reading</h3>
+            <p>Exploring self-development books, non-fiction logic, and cognitive growth guides.</p>
+          </div>
+        </div>
+
+        <div class="hobby-card glass-panel reveal">
+          <div class="hobby-icon"><svg data-lucide="palette"></svg></div>
+          <div class="hobby-info">
+            <h3>Artwork & Creativity</h3>
+            <p>Creating abstract sketches and electronic layouts that blend technology with visual art.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BOOK MODAL DISPLAY OVERLAY -->
+  <div class="book-overlay" id="book-overlay">
+    <div class="book-modal-card glass-panel">
+      <button class="book-close" id="book-close"><i data-lucide="x"></i></button>
+      <h3 class="book-modal-title" id="modal-title">Book Title</h3>
+      <span class="book-modal-author" id="modal-author">By Author</span>
+      <div class="book-modal-review" id="modal-review">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit...
+      </div>
+      <div class="book-modal-reflection" id="modal-reflection">
+        Yashwanth's ECE Application...
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 7: PROJECTS & INNOVATION -->
+  <section id="projects">
+    <h2 class="section-title">Projects & <span>Innovation</span></h2>
+    
+    <div class="projects-grid">
+      
+      <!-- Project 1: SRI RAKSHA -->
+      <div class="project-card glass-panel reveal">
+        <div class="proj-header">
+          <div class="proj-title-box">
+            <h3>Sri Raksha</h3>
+            <span class="proj-subtitle">Safety System</span>
+          </div>
+          <div class="proj-icon-box"><svg data-lucide="shield-alert"></svg></div>
+        </div>
+        
+        <p>
+          A women safety application being developed to support safer night commuting. Designed with futuristic, responsive telemetry structures for automated crisis handling.
+        </p>
+        
+        <ul class="proj-features-list">
+          <li>GPS Tracking Node</li>
+          <li>Live Location Sharing</li>
+          <li>Emergency Hot contacts</li>
+          <li>Police Alert Link</li>
+          <li>Safe Locations Database</li>
+          <li>Women Rider Booking</li>
+        </ul>
+        
+        <div class="proj-tech-row">
+          <span class="proj-tech-tag">Mobile App</span>
+          <span class="proj-tech-tag">GPS Telemetry</span>
+          <span class="proj-tech-tag">API Integration</span>
+        </div>
+      </div>
+
+      <!-- Project 2: CHIPZO -->
+      <div class="project-card glass-panel reveal">
+        <div class="proj-header">
+          <div class="proj-title-box">
+            <h3>Chipzo</h3>
+            <span class="proj-subtitle">ECE Logistics</span>
+          </div>
+          <div class="proj-icon-box"><svg data-lucide="package-search"></svg></div>
+        </div>
+        
+        <p>
+          A hardware delivery model developed by senior students, showcasing Yashwanth Gowda BM as the face of the project. Aims to route and deliver micro-electronic components directly to lab students in urgent need within 10 minutes.
+        </p>
+        
+        <ul class="proj-features-list">
+          <li>10-Min Component Routing</li>
+          <li>Real-time Stock Monitor</li>
+          <li>Interactive Lab Portal</li>
+          <li>Low latency delivery loop</li>
+        </ul>
+        
+        <div class="proj-tech-row">
+          <span class="proj-tech-tag">Logistics Layout</span>
+          <span class="proj-tech-tag">Lab Interface</span>
+          <span class="proj-tech-tag">Hardware Hub</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 8: GALLERY of memories -->
+  <section id="gallery">
+    <h2 class="section-title">Gallery of <span>Creativity & Memories</span></h2>
+    
+    <div class="gallery-filter-bar">
+      <button class="filter-btn active" data-filter="all">All Logs</button>
+      <button class="filter-btn" data-filter="artwork">Artwork</button>
+      <button class="filter-btn" data-filter="novels">Bookshelf</button>
+      <button class="filter-btn" data-filter="campus">Campus</button>
+      <button class="filter-btn" data-filter="events">Events</button>
+      <button class="filter-btn" data-filter="projects">Projects</button>
+    </div>
+
+    <div class="gallery-masonry">
+      
+      <div class="gallery-item" data-category="artwork">
+        <img src="images/gallery_artwork.png" alt="Futuristic electronics abstract artwork">
+        <div class="gallery-overlay-hover">
+          <h3>Circuit Aesthetic Art</h3>
+          <span>Category: Artwork</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="novels">
+        <img src="images/gallery_novels.png" alt="Cozy reading shelf logs">
+        <div class="gallery-overlay-hover">
+          <h3>Personal Study Stack</h3>
+          <span>Category: Bookshelf</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="campus">
+        <img src="images/gallery_campus.png" alt="Futuristic twilight campus BIT">
+        <div class="gallery-overlay-hover">
+          <h3>BIT Campus Twilight</h3>
+          <span>Category: Campus</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="events">
+        <img src="images/gallery_events.png" alt="Stage lights cultural festival">
+        <div class="gallery-overlay-hover">
+          <h3>Festive stage setup</h3>
+          <span>Category: Events</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="projects">
+        <img src="images/gallery_projects.png" alt="Futuristic ECE PCB schematic display">
+        <div class="gallery-overlay-hover">
+          <h3>PCB Waveform Interface</h3>
+          <span>Category: Projects</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- IMMERSIVE GALLERY LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close"><i data-lucide="x"></i></button>
+      <img src="" alt="Active fullscreen visual" id="lightbox-img">
+      <div class="lightbox-caption" id="lightbox-caption">Caption Text</div>
+    </div>
+  </div>
+
+  <!-- SECTION 9: FUTURE VISION -->
+  <section id="vision">
+    <h2 class="section-title">My <span>Vision</span></h2>
+    
+    <div class="vision-panel glass-panel reveal">
+      <p class="vision-text">
+        “My engineering journey is only the beginning. I aspire to grow into a successful Electronics Engineer who continuously learns, innovates and contributes to meaningful solutions. Every challenge, achievement and lesson becomes another step toward the future I dream of.”
+      </p>
+
+      <div class="vision-roadmap">
+        <div class="roadmap-step">
+          <div class="step-node"><svg data-lucide="binary"></svg></div>
+          <span>VLSI / Embeds</span>
+        </div>
+        <div class="roadmap-step">
+          <div class="step-node"><svg data-lucide="terminal-square"></svg></div>
+          <span>Robotics Core</span>
+        </div>
+        <div class="roadmap-step">
+          <div class="step-node"><svg data-lucide="cpu"></svg></div>
+          <span>Edge AI Systems</span>
+        </div>
+        <div class="roadmap-step">
+          <div class="step-node"><svg data-lucide="rocket"></svg></div>
+          <span>Global Innovator</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10: CONTACT -->
+  <section id="contact">
+    <h2 class="section-title">Let's <span>Connect</span></h2>
+    
+    <div class="contact-grid">
+      
+      <div class="contact-info-card glass-panel reveal">
+        <div class="contact-heading">
+          <h3>Terminal Nodes</h3>
+          <p>Ping my communication channels to establish a socket link.</p>
+        </div>
+        
+        <div class="contact-methods">
+          <a href="tel:9611902811" class="contact-item-link">
+            <div class="contact-icon"><svg data-lucide="phone"></svg></div>
+            <div class="contact-text">
+              <h4>Direct Call</h4>
+              <p>+91 9611902811</p>
+            </div>
+          </a>
+
+          <a href="mailto:yashu.mandya1137@gmail.com" class="contact-item-link">
+            <div class="contact-icon"><svg data-lucide="mail"></svg></div>
+            <div class="contact-text">
+              <h4>Electronic Mail</h4>
+              <p>yashu.mandya1137@gmail.com</p>
+            </div>
+          </a>
+        </div>
+        
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="LinkedIn Profile"><svg data-lucide="linkedin"></svg></a>
+          <a href="#" class="social-btn" aria-label="GitHub Repository"><svg data-lucide="github"></svg></a>
+          <a href="#" class="social-btn" aria-label="Instagram Page"><svg data-lucide="instagram"></svg></a>
+        </div>
+      </div>
+
+      <!-- Contact Message compiler Form -->
+      <div class="contact-form-card glass-panel reveal">
+        <form id="contact-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="form-name">Caller Identifier</label>
+              <input type="text" id="form-name" class="form-control" placeholder="Name or Organization" required>
+            </div>
+            <div class="form-group">
+              <label for="form-email">Socket Address</label>
+              <input type="email" id="form-email" class="form-control" placeholder="user@domain.com" required>
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label for="form-subject">Transmission Subject</label>
+            <input type="text" id="form-subject" class="form-control" placeholder="e.g. Project Collaboration">
+          </div>
+          <div class="form-group" style="margin-bottom: 25px;">
+            <label for="form-message">Payload Message</label>
+            <textarea id="form-message" class="form-control" placeholder="Enter transmission body here..." required></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary form-submit-btn">
+            Transmit Signal <i data-lucide="send"></i>
+          </button>
+          
+          <div id="form-status" class="form-status"></div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-quote">"Every Little Step Builds A Bigger Dream."</div>
+    
+    <div class="footer-nav">
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#involvement">Clubs</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+    </div>
+    
+    <div class="footer-line"></div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Yashwanth Gowda BM. Built with <span>Vanilla Core Logic</span>.</p>
+      <a href="#hero" class="back-to-top" aria-label="Back to Top"><svg data-lucide="arrow-up"></svg></a>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons & Javascript Entry point -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    // Initialize icons globally
+    lucide.createIcons();
+  </script>
+  <script src="main.js"></script>
+</body>
+</html>
